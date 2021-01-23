@@ -11,7 +11,7 @@ You can integrate the PlayerEx API using Gradle. In your mods `build.gradle` fil
 ```
 dependencies {
     runtimeOnly fg.deobf("com.github.CleverNucleus:PlayerEx:${version}")
-	compileOnly fg.deobf("com.github.CleverNucleus:PlayerEx:${version}:api")
+    compileOnly fg.deobf("com.github.CleverNucleus:PlayerEx:${version}:api")
 }
 ```
 
