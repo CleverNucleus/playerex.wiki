@@ -15,7 +15,7 @@ dependencies {
 }
 ```
 
-Replace `${version}` with the PlayerEx version - `1.1.7` for example.
+Replace `${version}` with the PlayerEx version - `1.1.8` for example.
 
 ```
 repositories {
