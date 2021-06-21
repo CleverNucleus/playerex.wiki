@@ -24,3 +24,4 @@ Installing the [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-l
 
 ### Structure
 The structure that a PlayerEx datapack should follow is shown below:
+![Example datapack structure](https://github.com/CleverNucleus/PlayerEx/blob/master/datapack_structure.png)
