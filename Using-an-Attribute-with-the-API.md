@@ -1,1 +1,2 @@
 # Using an Attribute with the API
+Following on from the previous page, [Adding an Attribute with the API](https://github.com/CleverNucleus/PlayerEx/wiki/Adding-an-Attribute-with-the-API), we will now use Max Mana to do some things in game.
