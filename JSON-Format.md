@@ -72,4 +72,28 @@ The following show examples of different attributes and how they're implemented 
 ```
 
 ### Explanation
-TODO
+A player attribute json file contains the following tags: *type*, *uuid*, *defaultValue*, *minValue*, *maxValue*, *translationKey*, *properties* and *functions*.
+
+#### type
+This describes the functionality of the attribute by defining the attribute in one of two categories: ``DATA`` and ``GAME``. Attributes of the ``GAME`` type are added to the player as player attributes and can have modifiers applied. Attributes of the ``DATA`` type, on the other hand, are not added to the player and cannot have modifiers applied - they exist as data storage and are not meant for in game functionality. Most of the time you will want your attribute to be of the ``GAME`` type (e.g. max health).
+
+#### uuid
+This is the attributes unique id and, obviously, must be unique to that attribute. It is used for internal logic and modifiers.
+
+#### defaultValue
+This is the *starting* value of the attribute that the player spawns in with (i.e. max health is 20 by default). By editing this value you can edit the initial value of the attribute.
+
+#### minValue
+The minimum value the attribute can have. No matter what the attribute's value will not go below this.
+
+#### maxValue
+The maximum value the attribute can have. No matter what the attribute's value will not go above this. It is important to note here that it is not advisable to thoughtlessly set the maximum value of every attribute to some arbitrary number like 9999999999, for reasons that will become clear later on.
+
+#### translationKey
+This is a pointer that refers to a language key representing the reader-friendly attribute name. For example, ``attribute.name.generic.max_health`` points to ``Max Health``. This may allow you to modify the attributes name more easily.
+
+#### properties
+This is a set of key-value pairs (implemented as a HashMap) that allows developers to attach custom information to attributes. By default, PlayerEx implements five properties that can be used: ``weight``, ``minroll``, ``maxroll``, ``percent`` and ``multiplier``. See [Attribute Properties](#) for information on how to use these.
+
+#### functions
+This is perhaps the most useful tag; it allows you to influence the value of other attributes depending on how the value of this attribute is modified. See [Attribute Functions](#) for information on how to use these.
