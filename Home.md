@@ -10,12 +10,21 @@ You can integrate the PlayerEx API using Gradle. In your mods `build.gradle` fil
 
 ```
 dependencies {
-    runtimeOnly fg.deobf("com.github.CleverNucleus:PlayerEx:${version}")
-    compileOnly fg.deobf("com.github.CleverNucleus:PlayerEx:${version}:api")
+    modImplementation "com.github.CleverNucleus:PlayerEx:${version}"
+    modImplementation "com.github.CleverNucleus:PlayerEx:${version}:api"
+    include "com.github.CleverNucleus:PlayerEx:${version}:api"
 }
 ```
 
-Replace `${version}` with the PlayerEx version - `1.1.8` for example.
+Replace `${version}` with the PlayerEx version - `2.0.1` for example. This puts PlayerEx in the runtime and will bundle the API with your build. PlayerEx includes jar-in-jar dependencies of [Cardinal Components](https://github.com/OnyxStudios/Cardinal-Components-API) Base and Entity packages, [Reach Entity Attributes](https://github.com/JamiesWhiteShirt/reach-entity-attributes), [Cloth Config API](https://github.com/shedaniel/cloth-config) and [TooltipFix](https://github.com/kyrptonaught/tooltipfix). 
+
+```
+dependencies {
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+```
+
+As of PlayerEx version 2.0.1 this is a Fabric mod, and has an external dependency for the Fabric API, so you must also compile that into the runtime.
 
 ```
 repositories {
