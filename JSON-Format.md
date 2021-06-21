@@ -93,7 +93,7 @@ The maximum value the attribute can have. No matter what the attribute's value w
 This is a pointer that refers to a language key representing the reader-friendly attribute name. For example, ``attribute.name.generic.max_health`` points to ``Max Health``. This may allow you to modify the attributes name more easily.
 
 #### properties
-This is a set of key-value pairs (implemented as a HashMap) that allows developers to attach custom information to attributes. By default, PlayerEx implements five properties that can be used: ``weight``, ``minroll``, ``maxroll``, ``percent`` and ``multiplier``. See [Attribute Properties](#) for information on how to use these.
+This is a set of key-value pairs (implemented as a HashMap) that allows developers to attach custom information to attributes. By default, PlayerEx implements five properties that can be used: ``weight``, ``minroll``, ``maxroll``, ``percent`` and ``multiplier``. See [Attribute Properties](https://github.com/CleverNucleus/PlayerEx/wiki/Attribute-Properties) for information on how to use these.
 
 #### functions
-This is perhaps the most useful tag; it allows you to influence the value of other attributes depending on how the value of this attribute is modified. See [Attribute Functions](#) for information on how to use these.
+This is perhaps the most useful tag; it allows you to influence the value of other attributes depending on how the value of this attribute is modified. See [Attribute Functions](https://github.com/CleverNucleus/PlayerEx/wiki/Attribute-Functions) for information on how to use these.
