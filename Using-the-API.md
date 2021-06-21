@@ -1,16 +1,39 @@
 # Using the API
 In order to explain the full extent of the API, an example mod will be created. It is assumed that you are already familiar with Fabric.
 
-Let us start with your main mod file, ExampleMod.java:
+Let us start with the main mod file, ExampleMod.java:
 ```
 public final class ExampleMod implements ModInitializer {
     // Defining our modid
     public static final String MODID = "examplemod";
     // Defining access to our attribute
-    public static final IAttribute MAGIC = PlayerAttributes.find(new Identifier(MODID, "magic"));
+    public static final IAttribute MAX_MANA = PlayerAttributes.find(new Identifier(MODID, "max_mana"));
     
     @Override
     public void onInitialize() {
         
     }
 ```
+
+In our mod's ``resources`` folder, we need to define our attribute's json file. We need to put it in ``data/examplemod/attributes`` and we need to call it ``max_mana.json``. It is defined below:
+
+```
+{
+    "type": "GAME",
+    "uuid": "0407920b-bd3a-4743-96e8-ee23aa8f0528",
+    "defaultValue": 10.0,
+    "minValue": 0.0,
+    "maxValue": 2147483647.0,
+    "translationKey": "attribute.name.examplemod.max_mana",
+    "properties": {
+        "weight": 0.8,
+        "minroll": 1.0,
+        "maxroll": 10.0
+    },
+    "functions": []
+}
+```
+
+We needed to generate a new UUID for our attribute, if you don't know how then [this webpage](https://www.uuidgenerator.net/dev-corner/java) may help (although if you need to read it you probably shouldn't be modding yet).
+
+We now have a fully functional attribute that we can play around with, congrats!
