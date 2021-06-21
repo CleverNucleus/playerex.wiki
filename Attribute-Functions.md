@@ -26,3 +26,17 @@ final value = adding value + current value - (current value * adding value / lim
 ```
 
 This form of addition results in two primary consequences: firstly, no matter how many points we add to Constitution, Knockback Resistance will never reach it's maximum value - it will only *tend* towards it, and it will require greater and greater numbers to increase it; secondly, this form of addition uses the attribute's maximum value as the limit parameter in the equation - this is why it is important to not just set the maximum value of every attribute to 9999999, since the greater the limit is relative to the amount being added, the more the result will trend closer towards a ``FLAT`` addition. I.e. taking the previous example, if the maximum value for Knockback Resistance was 100, the result would have been ~0.2499 - essentially a ``FLAT`` addition.
+
+### multiplier
+You may have noticed that in the previous example, when we added 1 point to Constitution we only added 0.01 points to Knockback Resistance. This is due to the multiplier being defined as 0.01. The multiplier works by multiplying the modified value before any logic happens - for the aforementioned example involving Max Health, the multiplier would have been 1.0, as a single point changed in Constitution results in a single point changed in Max Health.
+
+### Notes
+There are two things to keep in mind with attribute functions:
+
+#### Recursive Functions
+Lets say you define an attribute function for Constitution that adds a point in Armor; and then you define another function for Armor that adds a point to Melee Attack Damage; and then you add another function for Melee Attack Damage that adds a point to Constitution. What will happen is: ``a point is added to Constitution -> a point is added to Armor -> a point is added to Melee Attack Damage -> a point is added to Constitution -> cycle repeats in an infinite recursive loop``.
+
+Now, there won't actually be a recursive cycle because there is code to handle and prevent recursion, however it's something to keep in mind and attribute functions that would otherwise have caused recursion will instead not do anything at all, so they should be avoided.
+
+#### Attribute Modifiers
+The **type** tag that defines either a ``FLAT`` or ``DIMINISHING`` addition type will only apply to attribute modifiers if their operation is that of ADDITION. Multiplier operations can be safely used without worrying about weird numbers coming up. This is of course intentional as multiplier operations would have rendered the addition formula irrelevant anyway (multiplication > addition). It should be noted that attribute functions occur **whenever** the value of an attribute changes - this includes modifiers being applied, so long as they are applied through the PlayerEx API system.
