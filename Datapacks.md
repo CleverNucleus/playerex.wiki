@@ -25,3 +25,10 @@ Installing the [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-l
 ### Structure
 The structure that a PlayerEx datapack should follow is shown below:
 ![Example datapack structure](https://github.com/CleverNucleus/PlayerEx/blob/master/util/datapack_structure.png)
+
+If another mod has added its own attributes using the PlayerEx API, they likely have another folder under **data** titled as their modid; you can also add this folder into your datapack and edit their attributes. 
+
+### Editing the Datapack
+Adding a player attribute is as simple as adding a new ``.json`` file to the correct data folder; if you are not a developer and just wish to add an attribute, then it is advisable to add the attribute to the **playerex** folder, otherwise use your own modid. To modify an attribute just edit the relevant json. It is not recommended to *remove* any of the default attributes outright, as all the default attributes are implemented into the game. However, it is possible to remove that attribute's functionality (i.e. lifesteal): its default value is 0, at which the attribute has no game impact, so the correct way to disable it's functionality is to stop other attributes from increasing lifesteal's value - this is easy and only requires you to remove any functions from attributes that modify lifesteal's value.
+
+An example datapack is provided [here](). This example pack includes all the default attributes with their default state (i.e. the default PlayerEx implementation).
