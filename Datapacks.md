@@ -21,3 +21,6 @@ When going to create a world, you can load the appropriate datapack(s) of your c
 The following is the recommended method to load PlayerEx datapacks, as well one of the only ways to load PlayerEx datapacks on a server apart from modyfing the PlayerEx mod jar directly.
 
 Installing the [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader) mod allows for datapacks to be loaded during the worlds first creation/start, by placing the datapack in Open Loader's config folder (see the Open Loader page for information on how to do this).
+
+### Structure
+The structure that a PlayerEx datapack should follow is shown below:
