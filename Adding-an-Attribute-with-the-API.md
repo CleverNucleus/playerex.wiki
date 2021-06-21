@@ -34,6 +34,13 @@ In our mod's ``resources`` folder, we need to define our attribute's json file. 
 }
 ```
 
-We needed to generate a new UUID for our attribute, if you don't know how then [this webpage](https://www.uuidgenerator.net/dev-corner/java) may help (although if you need to read it you probably shouldn't be modding yet).
+We needed to generate a new UUID for our attribute, if you don't know how then [this webpage](https://www.uuidgenerator.net/dev-corner/java) may help (although if you need to read it you probably shouldn't be modding yet). We also need to define a name for our attribute in our language file:
+```
+{
+    "attribute.name.examplemod.max_mana": "Max Mana"
+}
+```
 
 We now have a fully functional attribute that we can play around with, congrats!
+
+We want to add a way to increase the Max Mana when we skill Intelligence, much like how we increase our Max Health when we skill Constitution. To do this we need to define an Attribute Function somewhere, and we can do this one of two ways: using a datapack entry (see []())
