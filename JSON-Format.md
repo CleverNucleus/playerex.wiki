@@ -1,6 +1,6 @@
 # JSON Format
 ### Description
-This page is dedicated to explaining the json format of player attributes. Additionally, some examples are shown.
+This page is formatted by first showing three examples of some attribute jsons, followed by an in-depth explanation of what each tag means and what everything does.
 
 ### Examples
 The following show examples of different attributes and how they're implemented using json.
