@@ -75,7 +75,7 @@ The following show examples of different attributes and how they're implemented 
 A player attribute json file contains the following tags: *type*, *uuid*, *defaultValue*, *minValue*, *maxValue*, *translationKey*, *properties* and *functions*.
 
 #### type
-This describes the functionality of the attribute by defining the attribute in one of two categories: ``DATA`` and ``GAME``. Attributes of the ``GAME`` type are added to the player as player attributes and can have modifiers applied. Attributes of the ``DATA`` type, on the other hand, are not added to the player and cannot have modifiers applied - they exist as data storage and are not meant for in game functionality. Most of the time you will want your attribute to be of the ``GAME`` type (e.g. max health).
+This describes the functionality of the attribute by defining the attribute in one of two categories: ``DATA`` and ``GAME``. Attributes of the ``GAME`` type are added to the player as player attributes and can have modifiers applied. Attributes of the ``DATA`` type, on the other hand, are not added to the player and cannot have modifiers applied - they exist as data storage and are not meant for in game functionality (to be specific, they turn the attribute into just a ``double`` variable provided by [Cardinal Components](https://github.com/OnyxStudios/Cardinal-Components-API), so it's a quick way to add an efficient data storage). Most of the time you will want your attribute to be of the ``GAME`` type (e.g. max health).
 
 #### uuid
 This is the attributes unique id and, obviously, must be unique to that attribute. It is used for internal logic and modifiers.
