@@ -22,7 +22,7 @@ PlayerLevelUpEvent.LEVEL_UP.register(player -> {
 ```
 
 ### NameplateRenderEvent
-This event fires on the client only whenever a player's nameplate is rendered (i.e. not when invisible or too far away). PlayerEx uses this event to add in the optional ``lvl n`` nameplate just below the player's name. The event passes through a ``PlayerEntityRenderer`` instance, an ``AbstractClientPlayerEntity` instance, a ``MatrixStack``, a ``VertexConsumerProvider`` and an ``int`` for light.
+This event fires on the client only whenever a player's nameplate is rendered (i.e. not when invisible or too far away). PlayerEx uses this event to add in the optional ``lvl n`` nameplate just below the player's name. The event passes through a ``PlayerEntityRenderer`` instance, an ``AbstractClientPlayerEntity`` instance, a ``MatrixStack``, a ``VertexConsumerProvider`` and an ``int`` for light.
 
 It can be used as shown below (this should be used in a *client* entry point):
 ```
