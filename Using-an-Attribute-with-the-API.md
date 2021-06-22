@@ -8,6 +8,7 @@ Following on from the previous page, [Adding an Attribute with the API](https://
 void genericMethod(PlayerEntity player) {
     // Cardinal Components data manager
     AttributeData data = ExAPI.DATA.get(player);
+    
     // Max Mana's value
     double value = data.get(ExampleMod.MAX_MANA.get());
     
@@ -21,6 +22,7 @@ void genericMethod(PlayerEntity player) {
 void genericMethod(PlayerEntity player) {
     // Cardinal Components data manager
     AttributeData data = ExAPI.DATA.get(player);
+    
     // Adding 4.0 to Max Mana
     data.add(ExampleMod.MAX_MANA.get(), 4.0D);
     
@@ -39,6 +41,7 @@ static UUID MODIFIER = UUID.fromString("d540c322-cd52-46db-8251-65928971151b");
 void genericMethod(PlayerEntity player) {
     // Cardinal Components data manager
     AttributeData data = ExAPI.DATA.get(player);
+    
     // Creating the EntityAttributeModifier object
     EntityAttributeModifier modifier = new EntityAttributeModifier(MODIFIER, "examplemod.modifier.max_mana", 4.0D, Operation.ADDITION);
     
