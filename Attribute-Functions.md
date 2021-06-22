@@ -31,7 +31,7 @@ This form of addition results in two primary consequences: firstly, no matter ho
 You may have noticed that in the previous example, when we added 1 point to Constitution we only added 0.01 points to Knockback Resistance. This is due to the multiplier being defined as 0.01. The multiplier works by multiplying the modified value before any logic happens - for the aforementioned example involving Max Health, the multiplier would have been 1.0, as a single point changed in Constitution results in a single point changed in Max Health.
 
 ### Notes
-There are two things to keep in mind with attribute functions:
+There are three things to keep in mind with attribute functions:
 
 #### Recursive Functions
 Lets say you define an attribute function for Constitution that adds a point in Armor; and then you define another function for Armor that adds a point to Melee Attack Damage; and then you add another function for Melee Attack Damage that adds a point to Constitution. What will happen is: ``a point is added to Constitution -> a point is added to Armor -> a point is added to Melee Attack Damage -> a point is added to Constitution -> cycle repeats in an infinite recursive loop``.
@@ -40,3 +40,10 @@ Now, there won't actually be a recursive cycle because there is code to handle a
 
 #### Attribute Modifiers
 The **type** tag that defines either a ``FLAT`` or ``DIMINISHING`` addition type will only apply to attribute modifiers if their operation is that of ADDITION. Multiplier operations can be safely used without worrying about weird numbers coming up. This is of course intentional as multiplier operations would have rendered the addition formula irrelevant anyway (multiplication > addition). It should be noted that attribute functions occur **whenever** the value of an attribute changes - this includes modifiers being applied, so long as they are applied through the PlayerEx API system.
+
+#### Exceptions
+There are cases in Minecraft where changing the value of an attribute may not cause its attribute functions to fire. These are cases where the attribute is modified outside of the PlayerEx API. Examples of these are:
+
+ - Equipping/Unequipping armor; the player's armor value changes but does not trigger attribute functions as this is a vanilla implementation.
+ - Equipping/Unequipping items; when holding a sword, for example, your damage and attack speed change but attribute functions would not be triggered here.
+ - Any potion effects, or implementation of the attribute modifier usage in ``ItemStack``.
