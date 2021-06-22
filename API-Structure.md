@@ -1,2 +1,2 @@
 # API Structure
-TODO (let's put a nifty image here)
+The structure of the api is shown below:
