@@ -1,4 +1,4 @@
-# Adding an Attribute with the API
+# Adding an Attribute
 In order to explain the full extent of the API, an example mod will be created. It is assumed that you are already familiar with Fabric.
 
 Let us start with the main mod file, ExampleMod.java:
