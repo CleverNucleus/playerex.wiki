@@ -10,9 +10,8 @@ You can integrate the PlayerEx API using Gradle. In your mods `build.gradle` fil
 
 ```
 dependencies {
-    modImplementation "com.github.CleverNucleus:PlayerEx:${version}"
+    modRuntime "com.github.CleverNucleus:PlayerEx:${version}"
     modImplementation "com.github.CleverNucleus:PlayerEx:${version}:api"
-    include "com.github.CleverNucleus:PlayerEx:${version}:api"
 }
 ```
 
@@ -31,9 +30,28 @@ repositories {
     maven {
         url = "https://jitpack.io/"
     }
+    maven {
+        name = 'Ladysnake Mods'
+        url = 'https://ladysnake.jfrog.io/artifactory/mods'
+    }
+    maven {
+        url "https://maven.jamieswhiteshirt.com/libs-release"
+        content {
+            includeGroup "com.jamieswhiteshirt"
+        }
+    }
+    maven {
+        url "https://maven.shedaniel.me/"
+    }
+    maven {
+		url "https://maven.terraformersmc.com/"
+	}
+    maven {
+        url "https://www.cursemaven.com"
+    }
 }
 ```
-
+Since PlayerEx has dependencies (jar-in-jar), you **must** include the above maven repositories; when you build your gradle project the required mods will be included.
 At the moment, the only online maven-structured repository is with jitpack, however with time alternatives may become available.
 
 After building the project and refreshing dependencies the API will become available in the developer environment. The API contains javadocs for eclipse users.
