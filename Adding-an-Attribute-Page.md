@@ -1,5 +1,5 @@
 # Adding an Attribute Page
-This page covers how to add your own attribute page to display our [newly created attribute](https://github.com/CleverNucleus/PlayerEx/wiki/Using-an-Attribute-with-the-API), Max Mana.
+This page covers how to add your own attribute page to display our [newly created attribute](https://github.com/CleverNucleus/PlayerEx/wiki/Using-an-Attribute), Max Mana.
 
 Firstly, we need to create our attribute page - we'll call it MagicPage.java:
 ```
