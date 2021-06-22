@@ -54,3 +54,11 @@ void genericMethod(PlayerEntity player) {
     // Note that once the modifier is applied, the only way to remove it is through AttributeData#removeAttributeModifier
 }
 ```
+If you want to access an attribute that is present by default from PlayerEx, Minecraft or Reach-Entity-Attributes, use the following:
+```
+void genericMethod() {
+    // Access to all Attribute instances implemented in the game
+    IPlayerAttribute maxHealth = PlayerAttributes.MAX_HEALTH.get();
+}
+```
+Please note that you should only use ``IAttribute#get`` in an ingame runtime method. Do not use this statically, or when a world instance does not exist (like trying to access the attribute in the main menu for some reason). This is because attributes are lazily loaded, and unless actually in game they will be null.
