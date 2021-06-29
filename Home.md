@@ -15,7 +15,7 @@ dependencies {
 }
 ```
 
-Replace `${version}` with the PlayerEx version - `2.0.1` for example. This puts PlayerEx in the runtime and will bundle the API with your build. PlayerEx includes jar-in-jar dependencies of [Cardinal Components](https://github.com/OnyxStudios/Cardinal-Components-API) Base and Entity packages, [Reach Entity Attributes](https://github.com/JamiesWhiteShirt/reach-entity-attributes), [Cloth Config API](https://github.com/shedaniel/cloth-config) and [TooltipFix](https://github.com/kyrptonaught/tooltipfix). 
+Replace `${version}` with the PlayerEx version - `2.0.2` for example. This puts PlayerEx in the runtime and will bundle the API with your build. PlayerEx includes jar-in-jar dependencies of [Cardinal Components](https://github.com/OnyxStudios/Cardinal-Components-API) Base and Entity packages, [Reach Entity Attributes](https://github.com/JamiesWhiteShirt/reach-entity-attributes), [Cloth Config API](https://github.com/shedaniel/cloth-config) and [TooltipFix](https://github.com/kyrptonaught/tooltipfix). 
 
 ```
 dependencies {
