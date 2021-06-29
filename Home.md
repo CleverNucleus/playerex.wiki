@@ -49,6 +49,9 @@ repositories {
     maven {
         url "https://www.cursemaven.com"
     }
+    maven {
+        url "https://jitpack.io/"
+    }
 }
 ```
 Since PlayerEx has dependencies (jar-in-jar), you **must** include the above maven repositories; when you build your gradle project the required mods will be included.
