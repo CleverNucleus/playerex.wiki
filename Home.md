@@ -28,9 +28,6 @@ As of PlayerEx version 2.0.1 this is a Fabric mod, and has an external dependenc
 ```
 repositories {
     maven {
-        url = "https://jitpack.io/"
-    }
-    maven {
         name = 'Ladysnake Mods'
         url = 'https://ladysnake.jfrog.io/artifactory/mods'
     }
