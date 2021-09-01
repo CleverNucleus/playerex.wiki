@@ -48,3 +48,5 @@ dependencies {
     modImplementation "curse.maven:playerex-409221:<file number>"
 }
 ```
+
+The last number after the colon refers to the file id; you should always try to use the latest file.
