@@ -1,9 +1,7 @@
 #### 1.17.1
-***
  - [Home](https://github.com/CleverNucleus/PlayerEx/wiki)
-
-#### 1.16.5
 ***
+#### 1.16.5
  - [Home (Old)](https://github.com/CleverNucleus/PlayerEx/wiki/Home-(Old))
  - [Datapacks](https://github.com/CleverNucleus/PlayerEx/wiki/Datapacks)
  - [Json Format](https://github.com/CleverNucleus/PlayerEx/wiki/JSON-Format)
