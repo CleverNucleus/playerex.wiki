@@ -2,6 +2,7 @@
  - [Home](https://github.com/CleverNucleus/PlayerEx/wiki)
    - [Preface](https://github.com/CleverNucleus/PlayerEx/wiki#preface)
    - [Developer Setup](https://github.com/CleverNucleus/PlayerEx/wiki#developer-setup)
+ - [In-game Content](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content)
 ***
 #### 1.16.5
  - [Home (Old)](https://github.com/CleverNucleus/PlayerEx/wiki/Home-(Old))
