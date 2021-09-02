@@ -48,4 +48,7 @@ PlayerEx adds some attributes to the game; shown below are the attributes added 
    - +2% Evasion (diminishing)
 
 ### Application
-The above attributes are added to the game and their functionality is fully implemented for all Living Entities (instances of `LivingEntity`). By default, PlayerEx only adds these attributes to the Player (`PlayerEntity`) in the following configuration:
+The above attributes are added to the game and their functionality is fully implemented for all Living Entities (instances of `LivingEntity`). By default, PlayerEx only adds these attributes to the Player (`PlayerEntity`), but datapacks can be used to add these attributes to any living entity (see the Data Attributes [Wiki](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks)).
+
+### Client Side
+PlayerEx adds some client-sided content too. 
