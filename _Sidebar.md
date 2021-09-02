@@ -5,6 +5,9 @@
  - [In-game Content](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content)
    - [Attributes](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#attributes)
    - [Application](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#application)
+   - [Config](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#config)
+   - [Something]()
+   - [Commands](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#commands)
 ***
 #### 1.16.5
  - [Home (Old)](https://github.com/CleverNucleus/PlayerEx/wiki/Home-(Old))
