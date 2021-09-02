@@ -7,3 +7,7 @@ PlayerEx utilises a modifier cache system that uses Cardinal Components. It can 
 
 The same class provides `Supplier` references to all the attributes added. They are lazy instances as depending on the stage/datapack, a given attribute may or may not exist. Therefore, when using these attribute references a null check should always be implemented. Also contained in the `ExAPI` class is a reference to the config, which is automatically synced when a player joins a world - so it can be called on both the client and server.
 
+### Page Registry
+The page registry, located at `com.github.clevernucleus.playerex.api.client.page.PageRegistry`, allows you to register new pages (with custom tab icons). Refer to the javadoc for details.
+
+Also in the page registry, is the ability to register "render layers". These are extensions of the `PageLayer` class, and allow you to create a gui screen and have it rendered on top of any page. This lets developers take a modular approach to gui components and allows for the addition of items to pre-existing pages.
