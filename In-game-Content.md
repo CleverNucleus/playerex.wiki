@@ -51,4 +51,28 @@ PlayerEx adds some attributes to the game; shown below are the attributes added 
 The above attributes are added to the game and their functionality is fully implemented for all Living Entities (instances of `LivingEntity`). By default, PlayerEx only adds these attributes to the Player (`PlayerEntity`), but datapacks can be used to add these attributes to any living entity (see the Data Attributes [Wiki](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks)).
 
 ### Client Side
-PlayerEx adds some client-sided content too. 
+PlayerEx adds some client-sided content; this includes a new gui screen for attributes, which is available through a new button attached to the survival inventory. This gui screen allows for players to spend experience to level up and gain skill points, which can then be spent to increase attributes. Also included is a multiplayer feature that displays the players level below their username. 
+
+### Config
+The configuration is powered by Cloth Config and exp4j. It is split into server side and client side options:
+
+Server-side:
+ - Enable/Disable resetting all PlayerEx attributes on death (requires restart).
+ - Enable/Disable displaying the player's level below their username on multiplayer (requires restart).
+ - Level Formula: you can define your own levelling equation, which dictates how much experience players need to reach the next level (requires restart).
+
+Client-side:
+ - Level Up sound effect volume (from mute to x1.5 times).
+ - Skill Up sound effect volume (from mute to x1.5 times).
+ - Inventory Button horizontal position in the survival inventory.
+ - Inventory Button vertical position in the survival inventory.
+
+### Commands
+The commands that PlayerEx adds all require the executing party (command block/player/server) to have permission level of 2 or more.
+
+ - `/playerex levelup <player> [amount]`
+   - Levels the player up by the amount.
+ - `/playerex reset <player>`
+   - Resets all attributes to default for the player.
+ - `/playerex refund <player> [amount]`
+   - Provides the player with the input amount of refunds, which allows the player to refund skilled attributes for skill points.
