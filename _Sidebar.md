@@ -9,6 +9,8 @@
    - [Config](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#config)
    - [Commands](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#commands)
  - [API for Developers](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers)
+   - [Cardinal Components](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers#cardinal-components)
+   - [Page Registry](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers#page-registry)
 ***
 #### 1.16.5
  - [Home (Old)](https://github.com/CleverNucleus/PlayerEx/wiki/Home-(Old))
