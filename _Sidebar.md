@@ -8,6 +8,7 @@
    - [Client side](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#client-side)
    - [Config](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#config)
    - [Commands](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#commands)
+ - [API for Developers](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers)
 ***
 #### 1.16.5
  - [Home (Old)](https://github.com/CleverNucleus/PlayerEx/wiki/Home-(Old))
