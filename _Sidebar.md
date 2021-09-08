@@ -8,6 +8,7 @@
    - [Client side](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#client-side)
    - [Config](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#config)
    - [Commands](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#commands)
+ - [TextplaceholderAPI](https://github.com/CleverNucleus/PlayerEx/wiki/TextplaceholderAPI)
  - [API for Developers](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers)
    - [Cardinal Components](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers#cardinal-components)
    - [Page Registry](https://github.com/CleverNucleus/PlayerEx/wiki/API-for-Developers#page-registry)
