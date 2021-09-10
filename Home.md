@@ -36,6 +36,9 @@ repositories {
         url "https://maven.shedaniel.me/"
     }
     maven {
+        url "https://maven.nucleoid.xyz/"
+    }
+    maven {
         url "https://maven.terraformersmc.com/"
     }
 }
