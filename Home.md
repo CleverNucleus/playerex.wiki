@@ -21,7 +21,7 @@ PlayerEx uses some jar-in-jar dependencies, which means you need to include the 
  - [Cardinal Components](https://www.curseforge.com/minecraft/mc-mods/cardinal-components) (Base and Entity); this is a jar-in-jar dependency
  - [Data Attributes](https://www.curseforge.com/minecraft/mc-mods/data-attributes)
  - [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config); this is a jar-in-jar dependency
- - [Text Placeholder API](https://github.com/Patbox/TextPlaceholderAPI)
+ - [Text Placeholder API](https://github.com/Patbox/TextPlaceholderAPI); this is a jar-in-jar dependency
  - [exp4j](https://www.objecthunter.net/exp4j/) (a non-minecraft library available on maven central); this is a jar-in-jar dependency
 
 The following maven repositories must also be present in your `build.gradle`:
