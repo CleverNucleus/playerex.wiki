@@ -66,6 +66,10 @@ Client-side:
  - Skill Up sound effect volume (from mute to x1.5 times).
  - Inventory Button horizontal position in the survival inventory.
  - Inventory Button vertical position in the survival inventory.
+ - Text squeeze in the horizontal direction for the playerex gui (in case translations require more space).
+ - Text squeeze in the vertical direction for the playerex gui (in case translations require more space).
+ - Enable/disable an item tooltip fix that makes items show the true values for attack damage/speed.
+   - Toggleable because some mods interfere with tooltips, and this allows playerex to remain more compatible.
 
 ### Commands
 The commands that PlayerEx adds all require the executing party (command block/player/server) to have permission level of 2 or more.
