@@ -53,4 +53,6 @@ dependencies {
 }
 ```
 
-The last number after the colon refers to the file id; you should always try to use the latest file.
+The last number after the colon refers to the file id; you should always try to use the latest file. 
+
+**It should be noted** that if you are using cursemaven to get playerex as a dependency, you will need to manually add all of playerex's dependencies as well, as they will not automatically be added like when using a proper maven repository. I only use cursemaven as a primary repository because I'm cheap and lazy. Until another method comes along that doesn't require me to spend money, this is it unfortunately.
