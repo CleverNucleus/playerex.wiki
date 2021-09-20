@@ -53,6 +53,8 @@ The above attributes are added to the game and their functionality is fully impl
 ### Client Side
 PlayerEx adds some client-sided content; this includes a new gui screen for attributes, which is available through a new button attached to the survival inventory. This gui screen allows for players to spend experience to level up and gain skill points, which can then be spent to increase attributes. Also included is a multiplayer feature that displays the players level below their username. 
 
+Additionally, a hotkey is provided to open/close the attributes screen gui; by default this is `r`.
+
 ### Config
 The configuration is powered by Cloth Config and exp4j. It is split into server side and client side options:
 
@@ -80,3 +82,7 @@ The commands that PlayerEx adds all require the executing party (command block/p
    - Resets all attributes to default for the player.
  - `/playerex refund <player> [amount]`
    - Provides the player with the input amount of refunds, which allows the player to refund skilled attributes for skill points.
+ - `/playerex cache clear`
+   - Clears the persistent player cache (of offline and online players). Players will have to rejoin the server to be added again (affects text placeholders).
+ - `/playerex cache remove <uuid>`
+   - Removes the input uuid/player from the persistent player cache.
