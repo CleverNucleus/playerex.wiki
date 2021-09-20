@@ -18,7 +18,7 @@ repositories {
 PlayerEx uses some jar-in-jar dependencies, which means you need to include the maven repository for those too. PlayerEx's dependencies are the following:
 
  - [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) (this should be present in your default build script)
- - [Cardinal Components](https://www.curseforge.com/minecraft/mc-mods/cardinal-components) (Base and Entity); this is a jar-in-jar dependency
+ - [Cardinal Components](https://www.curseforge.com/minecraft/mc-mods/cardinal-components) (Base, Entity & Level); this is a jar-in-jar dependency
  - [Data Attributes](https://www.curseforge.com/minecraft/mc-mods/data-attributes)
  - [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config); this is a jar-in-jar dependency
  - [Text Placeholder API](https://github.com/Patbox/TextPlaceholderAPI); this is a jar-in-jar dependency
