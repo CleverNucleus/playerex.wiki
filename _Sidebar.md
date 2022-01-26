@@ -2,9 +2,9 @@
  - [Home](https://github.com/CleverNucleus/PlayerEx/wiki)
 ***
 #### 1.17.1
- - [Home](https://github.com/CleverNucleus/PlayerEx/home-1.17.1)
-   - [Preface](https://github.com/CleverNucleus/PlayerEx/wiki#preface)
-   - [Developer Setup](https://github.com/CleverNucleus/PlayerEx/wiki#developer-setup)
+ - [Home](https://github.com/CleverNucleus/PlayerEx/wiki/Home-1.17.1)
+   - [Preface](https://github.com/CleverNucleus/PlayerEx/wiki/Home-1.17.1#preface)
+   - [Developer Setup](https://github.com/CleverNucleus/PlayerEx/wiki/Home-1.17.1#developer-setup)
  - [In-game Content](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content)
    - [Attributes](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#attributes)
    - [Application](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content#application)
