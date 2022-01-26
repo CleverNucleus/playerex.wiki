@@ -54,3 +54,12 @@ Most of PlayerEx's configurability is driven by Data Attributes, but there are s
 | Horizontal Text Scale | Client | How squished the text on the attributes/combat screen is in the horizontal direction (good for languages with long form translations). |
 | Vertical Text Scale | Client | How squished the text on the attributes/combat screen is in the vertical direction (good for languages with long form translations). |
 | Tooltip Attributes | Client | How weapon tooltips should display their Attack Damage/Speed attributes; by default, increasing your attack damage/speed is not reflected in the tooltip of these attributes - PlayerEx fixes this, but offers the option to choose between different solutions:<br>**1.** Does not fix the issue and leaves tooltips alone (i.e. if you had 5 attack damage, the tooltip of a sword would not show this. This option is available in the event that you are playing with another mod that changes tooltips, and would otherwise be incompatible.</br><br>**2.** Displays attack damage/speed the same way attributes are displayed on tooltips, and only shows the modifier values.</br><br>**3.** Displays the attack damage/speed in the vanilla way, but fixes the values so that they reflect the player's values.</br>
+
+### Commands
+| **Command** | **Function** |
+|:------------|:-------------|
+| `/playerex levelup <player>` | Levels the input player up by one. |
+| `/playerex level <player> [amount]` | Levels the input player up by the input amount. |
+| `/playerex refund <player>` | Gives the input player one refund point. |
+| `/playerex refund <player> [amount]` | Gives the input player the input amount of refund points. |
+| `/playerex reset <player>` | Resets all attributes and skill points on the input player to their defaults. |
