@@ -9,6 +9,7 @@
  - [TextPlaceholderAPI](https://github.com/CleverNucleus/PlayerEx/wiki/TextPlaceholderAPI-1.18.1)
    - [Provided Placeholders](https://github.com/CleverNucleus/PlayerEx/wiki/TextPlaceholderAPI-1.18.1#provided-placeholders)
    - [Notes](https://github.com/CleverNucleus/PlayerEx/wiki/TextPlaceholderAPI-1.18.1#notes)
+ - [API](https://github.com/CleverNucleus/PlayerEx/wiki/API-1.18.1)
 ***
 #### 1.17.1
  - [Home](https://github.com/CleverNucleus/PlayerEx/wiki/Home-1.17.1)
