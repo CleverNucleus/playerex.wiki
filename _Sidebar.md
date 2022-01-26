@@ -6,6 +6,9 @@
    - [GUI](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content-1.18.1#gui)
    - [Config](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content-1.18.1#config)
    - [Commands](https://github.com/CleverNucleus/PlayerEx/wiki/In-game-Content-1.18.1#commands)
+ - [TextPlaceholderAPI](https://github.com/CleverNucleus/PlayerEx/wiki/TextPlaceholderAPI-1.18.1)
+   - []()
+   - []()
 ***
 #### 1.17.1
  - [Home](https://github.com/CleverNucleus/PlayerEx/wiki/Home-1.17.1)
