@@ -37,3 +37,11 @@ PlayerEx also changes some vanilla attributes:
 | Knockback Resistance | `minecraft:generic.knockback_resistance` | Changed stacking behaviour from FLAT (default) to DIMINISHING. |
 | Max Health | `minecraft:generic.max_health` | Increased max value from 1024 to Integer.MAX_VALUE. |
 
+Some attributes have functions attached, which means that increasing them increases other attributes:
+
+#### Attribute Functions
+| **Attribute** | **Functions** |
+|:--------------|:--------------|
+| Constitution | |
+| | +1 Max Health  
+todo|
