@@ -58,8 +58,6 @@ Most of PlayerEx's configurability is driven by Data Attributes, but there are s
 ### Commands
 | **Command** | **Function** |
 |:------------|:-------------|
-| `/playerex levelup <player>` | Levels the input player up by one. |
 | `/playerex level <player> [amount]` | Levels the input player up by the input amount. |
-| `/playerex refund <player>` | Gives the input player one refund point. |
 | `/playerex refund <player> [amount]` | Gives the input player the input amount of refund points. |
 | `/playerex reset <player>` | Resets all attributes and skill points on the input player to their defaults. |
