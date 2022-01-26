@@ -36,3 +36,21 @@ PlayerEx also changes some vanilla attributes:
 | Armor Toughness | `minecraft:generic.armor_toughness` | Increased max value from 20 to Integer.MAX_VALUE. |
 | Knockback Resistance | `minecraft:generic.knockback_resistance` | Changed stacking behaviour from FLAT (default) to DIMINISHING. |
 | Max Health | `minecraft:generic.max_health` | Increased max value from 1024 to Integer.MAX_VALUE. |
+
+### GUI
+PlayerEx adds tabs to the survival inventory that let the player navigate between their inventory, attributes screen and combat attributes screen. These latter screens allow the player to view their attributes and spend skill points to level up and increase certain attributes. These have an RPG theme.
+
+### Config
+Most of PlayerEx's configurability is driven by Data Attributes, but there are some items that have a dedicated config - this is split up into server and client items.
+
+| **Item** | **Side** | **Function** |
+|:---------|:---------|:-------------|
+| Reset On Death | Server | On death, the player's attributes, level and Skill Points revert to their defaults. |
+| Level Nameplates | Server | For every `LivingEntity` with the Level attribute, a nameplate displays above that entity displaying their level (for players on multiplayer this is just above the head but below the nametag). |
+| Skill Points per Level | Server | How many Skill Points the player gets for each level up. |
+| Level Up Formula | Server | Dictates how many experience levels are required for the player to level up. |
+| Level Up Volume | Client | How loud the level up sound effect is (can be set to 0 to mute). |
+| Skill Up Volume | Client | How loud the spend skill point sound effect is (can be set to 0 to mute). |
+| Horizontal Text Scale | Client | How squished the text on the attributes/combat screen is in the horizontal direction (good for languages with long form translations). |
+| Vertical Text Scale | Client | How squished the text on the attributes/combat screen is in the vertical direction (good for languages with long form translations). |
+| Tooltip Attributes | Client | How weapon tooltips should display their Attack Damage/Speed attributes; by default, increasing your attack damage/speed is not reflected in the tooltip of these attributes - PlayerEx fixes this, but offers the option to choose between different solutions:<br>**1.** Does not fix the issue and leaves tooltips alone (i.e. if you had 5 attack damage, the tooltip of a sword would not show this. This option is available in the event that you are playing with another mod that changes tooltips, and would otherwise be incompatible.</br><br>**2.** Displays attack damage/speed the same way attributes are displayed on tooltips, and only shows the modifier values.</br><br>**3.** Displays the attack damage/speed in the vanilla way, but fixes the values so that they reflect the player's values.</br>
