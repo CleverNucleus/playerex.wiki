@@ -21,11 +21,11 @@ PlayerEx adds some attributes to the game. By default these attributes are only 
 | Wither Resistance | `playerex:wither_resistance` | `LivingEntity` | `DIMINISHING` | Reduces wither damage by the amount (100% is immunity). |
 | Breaking Speed | `playerex:breaking_speed` | `PlayerEntity` | `FLAT` | Defines the base block breaking speed. |
 | Level | `playerex:level` | `LivingEntity` | `FLAT` | An RPG like level value attribute; does nothing. |
-| Constitution | `playerex:constitution` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes; does nothing. |
-| Strength| `playerex:strength` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes; does nothing. |
-| Dexterity| `playerex:dexterity` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes; does nothing. |
-| Intelligence| `playerex:intelligence` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes; does nothing. |
-| Luckiness| `playerex:luckiness` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes; does nothing. |
+| Constitution | `playerex:constitution` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes:<br>+1 Max Health</br><br>+0.1 Knockback Resistance</br><br>+0.1 Poison Resistance</br> |
+| Strength| `playerex:strength` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes:<br>+0.25 Melee Attack Damage</br><br>+0.5 Armor</br><br>+0.01 Health Regeneration/s</br> |
+| Dexterity| `playerex:dexterity` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes:<br>+0.1 Attack Speed</br><br>+0.25 Ranged Damage</br><br>+5% Melee Crit Damage</br><br>+0.1 Lightning Resistance</br> |
+| Intelligence| `playerex:intelligence` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes:<br>+2% Heal Amplification</br><br>+5% Ranged Crit Damage</br><br>+0.1 Wither Resistance</br> |
+| Luckiness| `playerex:luckiness` | `LivingEntity` | `FLAT` | An RPG like stat value used to increase other attributes:<br>+0.1 Luck</br><br>+2% Evasion</br><br>+2% Melee Crit Chance</br><br>+2% Ranged Crit Chance</br> |
 
 PlayerEx also changes some vanilla attributes:
 
@@ -36,12 +36,3 @@ PlayerEx also changes some vanilla attributes:
 | Armor Toughness | `minecraft:generic.armor_toughness` | Increased max value from 20 to Integer.MAX_VALUE. |
 | Knockback Resistance | `minecraft:generic.knockback_resistance` | Changed stacking behaviour from FLAT (default) to DIMINISHING. |
 | Max Health | `minecraft:generic.max_health` | Increased max value from 1024 to Integer.MAX_VALUE. |
-
-Some attributes have functions attached, which means that increasing them increases other attributes:
-
-#### Attribute Functions
-| **Attribute** | **Functions** |
-|:--------------|:--------------|
-| Constitution | |
-| | +1 Max Health  
-todo|
