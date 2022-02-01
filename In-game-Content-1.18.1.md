@@ -45,6 +45,7 @@ Most of PlayerEx's configurability is driven by Data Attributes, but there are s
 
 | **Item** | **Side** | **Function** |
 |:---------|:---------|:-------------|
+| Disable Attributes GUI | Server | Hides inventory tabs, disables opening of attributes screen. |
 | Reset On Death | Server | On death, the player's attributes, level and Skill Points revert to their defaults. |
 | Level Nameplates | Server | For every `LivingEntity` with the Level attribute, a nameplate displays above that entity displaying their level (for players on multiplayer this is just above the head but below the nametag). |
 | Skill Points per Level | Server | How many Skill Points the player gets for each level up. |
@@ -58,6 +59,8 @@ Most of PlayerEx's configurability is driven by Data Attributes, but there are s
 ### Commands
 | **Command** | **Function** |
 |:------------|:-------------|
-| `/playerex level <player> [amount]` | Levels the input player up by the input amount. |
+| `/playerex levelup <player> [amount]` | Levels the input player up by the input amount. |
 | `/playerex refund <player> [amount]` | Gives the input player the input amount of refund points. |
 | `/playerex reset <player>` | Resets all attributes and skill points on the input player to their defaults. |
+
+**Also see commands available with [Offline Player Cache](https://github.com/CleverNucleus/OfflinePlayerCache), which is included with PlayerEx.**
