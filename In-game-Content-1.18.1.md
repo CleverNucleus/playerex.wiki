@@ -62,5 +62,7 @@ Most of PlayerEx's configurability is driven by Data Attributes, but there are s
 | `/playerex levelup <player> [amount]` | Levels the input player up by the input amount. |
 | `/playerex refund <player> [amount]` | Gives the input player the input amount of refund points. |
 | `/playerex reset <player>` | Resets all attributes and skill points on the input player to their defaults. |
+| `/playerex skillAttribute <player> <attribute>` | Skills the input attribute, provided the player has a Skill Point available. |
+| `/playerex refundAttribute <player> <attribute>` | Refunds the input attribute, provided the player has a Refund Point available. |
 
 **Also see commands available with [Offline Player Cache](https://github.com/CleverNucleus/OfflinePlayerCache), which is included with PlayerEx.**
