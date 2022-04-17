@@ -1,5 +1,6 @@
-### Reverting Melee Crit Behaviour to Vanilla
 First please see the Data Attributes [wiki](https://github.com/CleverNucleus/DataAttributes/wiki/Datapacks).
+
+### Reverting Melee Crit Behaviour to Vanilla
 
 PlayerEx subtly changes Minecraft's melee crit to be chanced based, instead of on-jump. Furthermore, melee crit damage is also changed to be attribute based, instead of a flat x1.5. This behaviour can be reverted with a datapack - this section covers how to do this.
 
@@ -146,3 +147,73 @@ Now all you need to do is use the datapack when creating the world. Note that if
 
 
 This datapack does not remove the melee critical chance/damage attributes from the game, it just removes them from the player (which is the only entity that these attributes apply to anyway). By removing these attributes from the player, the player automatically reverts to vanilla crit behaviour. Note that melee crit chance and melee crit damage are independent of each other, and can function by themselves - i.e. you could have vanilla crit behaviour (on-jump) but the damage is PlayerEx based; or you could have chance based PlayerEx crit chance but the damage is vanilla (x1.5).
+
+### Setting your starting health
+By default, PlayerEx does not modify your starting health. However, it can if you want it to. For this example, we are changing the starting health from the default 20 (10 Hearts) to 6 (3 Hearts).
+
+#### Step 1 - File-Folder Structure.
+You need to create the following file-folder structure:
+```
+anything.zip
+├ pack.mcmeta
+└ data
+    ├ anything
+    |   └ attributes
+    |       └ entity_types.json
+    └ minecraft
+        └ attributes
+            └ overrides
+                └ generic.max_health.json
+```
+
+Where `anything` can be named as you like - but it must not be `playerex` or `minecraft`.
+
+#### Step 2 - pack.mcmeta.
+Your `pack.mcmeta` file needs the following json code:
+
+```json
+{
+    "pack": {
+        "pack_format": 8,
+        "description": [
+            {
+                "text": "ExamplePack",
+                "color":"gold"
+            },
+            {
+                "text": "\nCleverNucleus/PlayerEx",
+                "color":"yellow"
+            }
+        ]
+    }
+}
+```
+
+#### Step 3 - entity_types.json.
+Your `entity_types.json` file needs the following json code:
+
+```json
+{
+    "values": {
+        "minecraft:player": {
+            "minecraft:generic.max_health": 6.0
+        }
+    }
+}
+```
+
+#### Step 4 - generic.max_health.json.
+Your `generic.max_health.json` file needs the following json code:
+
+```json
+{
+    "fallbackValue": 6.0,
+    "minValue": 1.0,
+    "maxValue": 2147483647.0,
+    "translationKey": "attribute.name.generic.max_health",
+    "stackingBehaviour": "FLAT"
+}
+```
+
+#### Step 5 - Using the datapack
+Now all you need to do is use the datapack when creating the world. Note that if creating a multiplayer world, you should start the server and generate the world, making sure no one joins, and then close the server and put the datapack in the relevant world folder before restarting the server and allowing players to join. Alternatively you could use a global datapack mod or similar.
