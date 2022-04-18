@@ -11,6 +11,7 @@
    - [Notes](https://github.com/CleverNucleus/PlayerEx/wiki/TextPlaceholderAPI-1.18.1#notes)
  - [FAQ](https://github.com/CleverNucleus/PlayerEx/wiki/FAQ)
    - [Reverting Melee Crit Behaviour to Vanilla](https://github.com/CleverNucleus/PlayerEx/wiki/FAQ#reverting-melee-crit-behaviour-to-vanilla)
+   - [Setting your maximum health](https://github.com/CleverNucleus/PlayerEx/wiki/FAQ#setting-your-starting-health)
  - [API](https://github.com/CleverNucleus/PlayerEx/wiki/API-1.18.1)
 ***
 #### 1.17.1
